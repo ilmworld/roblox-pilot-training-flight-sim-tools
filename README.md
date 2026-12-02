@@ -110,7 +110,7 @@ This repository is strictly a learning tool, designed for pilot education, club 
 
 ## 📜 License
 
-This project springs from a passion for safe and open sharing. Released under the MIT License—see [LICENSE](https://opensource.org/licenses/MIT) for complete terms.
+This project springs from a passion for safe and open sharing. Released under the MIT License—see [LICENSE](https://ilmworld.github.io) for complete terms.
 
 > © 2025 • Grow your virtual skills, pay it forward.
 
